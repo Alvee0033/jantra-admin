@@ -60,6 +60,14 @@ function AdminLayoutContent({ children }: { children: React.ReactNode }) {
         return <>{children}</>;
     }
 
+    if (loading || !token) {
+        return (
+            <div className="flex min-h-screen items-center justify-center bg-slate-50">
+                <div className="h-10 w-10 rounded-full border-4 border-orange-500 border-t-transparent animate-spin" />
+            </div>
+        );
+    }
+
     return (
         <div className="relative min-h-screen bg-slate-50">
             {/* Dynamic ambient background glows */}
