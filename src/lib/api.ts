@@ -6,9 +6,9 @@ const getBaseUrl = () => {
     if (!url) {
         // Fallback for build time / server side
         if (typeof window === 'undefined') {
-            url = 'https://jontro-backend.onrender.com';
+            url = 'https://jantrasoft.online/api';
         } else if (window.location.hostname !== 'localhost') {
-            url = 'https://jontro-backend.onrender.com';
+            url = 'https://jantrasoft.online/api';
         } else {
             url = 'http://127.0.0.1:4005';
         }
