@@ -174,7 +174,7 @@ export default function BillingInvoicePage() {
 
     const handleServiceSelect = (index: number, serviceTitle: string) => {
         const found = services.find(s => s.title === serviceTitle);
-        const price = found?.priceMinUsd || 0;
+        const price = currency === "BDT" ? (found?.priceMinBdt || found?.priceMinUsd || 0) : (found?.priceMinUsd || 0);
         const newItems = [...items];
         newItems[index] = {
             ...newItems[index],

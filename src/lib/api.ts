@@ -6,9 +6,9 @@ const getBaseUrl = () => {
     if (!url) {
         // Fallback for build time / server side
         if (typeof window === 'undefined') {
-            url = 'https://jantrasoft.online/api';
+            url = 'http://ljo1wo48gzuqh41w9mbfzmid.163.227.239.97.sslip.io/api';
         } else if (window.location.hostname !== 'localhost') {
-            url = 'https://jantrasoft.online/api';
+            url = 'http://ljo1wo48gzuqh41w9mbfzmid.163.227.239.97.sslip.io/api';
         } else {
             url = 'http://127.0.0.1:4005';
         }
