@@ -3,11 +3,13 @@ import axios from 'axios';
 const getBaseUrl = () => {
     let url = process.env.NEXT_PUBLIC_API_URL;
 
+    if (!url) {
         if (typeof window !== 'undefined' && window.location.hostname === 'localhost') {
             url = 'http://127.0.0.1:4005';
         } else {
-            url = 'http://ljo1wo48gzuqh41w9mbfzmid.163.227.239.97.sslip.io/api';
+            url = 'https://ljo1wo48gzuqh41w9mbfzmid.163.227.239.97.sslip.io/api';
         }
+    }
 
     // Ensure /api suffix
     return url.endsWith('/api') ? url : `${url}/api`;
